@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saltglass Atlas — an open-world lantern road</title>
+<style>
+  html,body{margin:0;height:100%;background:#10202b;overflow:hidden}
+  #wrap{position:fixed;inset:0;display:grid;place-items:center;background:radial-gradient(1200px 700px at 50% 35%,#1d3a4a,#0a1822)}
+  canvas{width:min(100vw,177.78vh);height:min(56.25vw,100vh);display:block;box-shadow:0 24px 80px rgba(0,0,0,.55);background:#79b7a5}
+  #fallback{position:fixed;inset:auto 16px 16px 16px;color:#fff;font:16px Verdana,sans-serif;text-align:center}
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="720" aria-label="Saltglass Atlas open world game"></canvas></div>
+<noscript><div id="fallback">Saltglass Atlas needs JavaScript. Walk, ride, sail, light the nine beacons.</div></noscript>
+<script src="src/world.js"></script>
+<script src="src/quests.js"></script>
+<script src="src/render.js"></script>
+<script src="src/hud.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
